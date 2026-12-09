@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PojištěníApp</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/Pojistenec.js"></script>
+  <script defer src="js/Evidence.js"></script>
+  <script defer src="js/Aplikace.js"></script>
+</head>
+<body>
+  <header><nav><strong>PojištěníApp</strong><a href="#seznam">Pojištěnci</a><a href="#novy">Nový pojištěnec</a></nav></header>
+  <main>
+    <section id="seznam">
+      <h1>Pojištěnci</h1>
+      <p id="prazdny">Zatím nebyl přidán žádný pojištěnec.</p>
+      <div class="tabulka"><table><thead><tr><th>Jméno a příjmení</th><th>Telefon</th><th>Věk</th></tr></thead><tbody id="pojistenci"></tbody></table></div>
+    </section>
+    <section id="novy">
+      <h2>Nový pojištěnec</h2>
+      <form id="formular">
+        <div class="pole"><label for="jmeno">Jméno</label><input id="jmeno" required maxlength="60" autocomplete="given-name"></div>
+        <div class="pole"><label for="prijmeni">Příjmení</label><input id="prijmeni" required maxlength="60" autocomplete="family-name"></div>
+        <div class="pole"><label for="vek">Věk</label><input id="vek" type="number" min="0" max="120" step="1" required></div>
+        <div class="pole"><label for="telefon">Telefon</label><input id="telefon" type="tel" required maxlength="30" autocomplete="tel" placeholder="+420 123 456 789"></div>
+        <div class="akce"><button type="submit">Uložit</button><p id="zprava" role="status" aria-live="polite"></p></div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
